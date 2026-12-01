@@ -21,7 +21,7 @@
 <p>
   <a href="https://github.com/chuntian-888/chitu-bootmaster"><b>💻 源码仓库</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.116</b></a>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.117</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本</b></a>
 </p>
@@ -36,7 +36,8 @@
 
 | 版本 | 说明 | 大小 |
 | --- | --- | --- |
-| [**v1.9.116**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.116) | 当前版 · 氛围灯 7 种样式（环流 / 彗星 / 双追 / 镜面 / 彩虹 / 呼吸 / 电子流） | **0.44 MB** |
+| [**v1.9.117**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.117) | 当前版 · 氛围灯画法重做：ADD 混合 + 10 层柔光 + 同色系配色，修彩虹色相 bug | **0.44 MB** |
+| [v1.9.116](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.116) |  氛围灯 7 种样式（环流 / 彗星 / 双追 / 镜面 / 彩虹 / 呼吸 / 电子流） | **0.44 MB** |
 | [v1.9.115](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.115) | 撤掉 Kotlin 回纯 Java，包体 1.01 → 0.44 MB | 0.44 MB |
 | [v1.9.114](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.114) | 定位体系：日志坐标 / 崩溃守门人 / 区段地图 | 1.02 MB |
 | [v1.9.113](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.113) | 架构：Java + Kotlin + C/C++ 原生库 | 1.01 MB |
@@ -62,7 +63,7 @@
 
 ### 完整版本时间线
 
-**2026-11-26 → 12-01，共 110 个 APK、109 个版本，全在 Releases 里。**
+**2026-11-26 → 12-02，共 111 个 APK、110 个版本，全在 Releases 里。**
 
 | 阶段 | 版本跨度 | 主线 |
 | --- | --- | --- |
@@ -77,6 +78,7 @@
 | 定位期 | v1.9.114 | 日志带 [类.方法:行]、崩溃现场落盘、MainActivity 切 18 段、模块地图、架构与排障文档 |
 | 回正期 | v1.9.115 | 撤掉 Kotlin 回纯 Java，APK 1.01 → 0.44 MB；C++ 层保留 4 KB |
 | 灯带期 | v1.9.116 | 氛围灯 7 种样式 + 设置页试看；光带压到屏高 5.5%、贴边 4px 亮线 |
+| 灯带期 2 | v1.9.117 | 画法推倒重来：ADD 混合 + 10 层连续衰减 + 同色系配色；修彩虹色相 0~1 的 bug |
 
 > v1.6.1 之前的应用名是「赤兔启航」，之后统一叫「赤兔自启」。文件名统一为 `chitu_v<版本>_x86.apk`（GitHub 的附件名不支持中文，只能英文）。
 
@@ -91,7 +93,7 @@
 **电脑上装**（车机已开 USB 调试）：
 
 ```bash
-adb install -r -t chitu_v1.9.116_x86.apk
+adb install -r -t chitu_v1.9.117_x86.apk
 ```
 
 升级安装必须同签名，报签名冲突就先卸载旧版再装。
