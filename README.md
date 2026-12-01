@@ -53,7 +53,7 @@
 **电脑上装**（车机已开 USB 调试）：
 
 ```bash
-adb install -r -t chitu_v1.9.106.apk
+adb install -r -t chitu_v1.9.106_x86.apk
 ```
 
 升级安装必须同签名；报签名冲突就先卸载旧版再装。
