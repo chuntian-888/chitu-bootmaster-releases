@@ -21,7 +21,7 @@
 <p>
   <a href="https://github.com/chuntian-888/chitu-bootmaster"><b>💻 源码仓库</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.112</b></a>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.113</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本</b></a>
 </p>
@@ -36,7 +36,8 @@
 
 | 版本 | 说明 | 大小 |
 | --- | --- | --- |
-| [**v1.9.112**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.112) | 当前版 · 氛围灯重做：多色环流（参考 Muviz Edge） | **0.43 MB** |
+| [**v1.9.113**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.113) | 当前版 · 架构：Java + Kotlin + C/C++ 原生库 | **1.01 MB** |
+| [v1.9.112](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.112) | 氛围灯重做：多色环流（参考 Muviz Edge） | 0.43 MB |
 | [v1.9.111](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.111) | 新增启动过程「屏幕氛围灯」（单色呼吸） | 0.44 MB |
 | [v1.9.110](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.110) | 侧栏底部重做成一张「身份卡」 | 0.44 MB |
 | [v1.9.109](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.109) | 「开机附加动作」里进度浮窗置顶 | 0.44 MB |
@@ -58,7 +59,7 @@
 
 ### 完整版本时间线
 
-**2026-11-26 → 12-01，共 106 个 APK、105 个版本，全在 Releases 里。**
+**2026-11-26 → 12-01，共 107 个 APK、106 个版本，全在 Releases 里。**
 
 | 阶段 | 版本跨度 | 主线 |
 | --- | --- | --- |
@@ -68,7 +69,8 @@
 | 瘦身期 | v1.9.98 – v1.9.106 | 蓝奏云上传/下载链路打通，字体从内置改系统，包体 13.63 → 10.29 → 0.42 MB |
 | 遥控期 | v1.9.107 | 进度浮窗加「停」按钮，随时中止开机流程 |
 | 打磨期 | v1.9.108 – v1.9.110 | 弹窗常用项置顶（108）、设置页浮窗置顶（109）、侧栏底部收成身份卡（110） |
-| 光效期 | v1.9.111 – v1.9.112 | 启动过程屏幕氛围灯：先做单色呼吸（111），再参考 Muviz Edge 改成多色环流 + 柔边双台阶 + 音乐律动 + 三套配色（112） |
+| 光效期 | v1.9.111 – v1.9.112 | 启动过程屏幕氛围灯：单色呼吸 → 多色环流 + 柔边 + 音乐律动 + 三套配色 |
+| 架构期 | v1.9.113 | 引入 Kotlin 计算层与 C++ 原生库 libglowcore.so，包体 0.43 → 1.01 MB |
 
 > v1.6.1 之前的应用名是「赤兔启航」，之后统一叫「赤兔自启」。文件名统一为 `chitu_v<版本>_x86.apk`（GitHub 的附件名不支持中文，只能英文）。
 
@@ -83,7 +85,7 @@
 **电脑上装**（车机已开 USB 调试）：
 
 ```bash
-adb install -r -t chitu_v1.9.112_x86.apk
+adb install -r -t chitu_v1.9.113_x86.apk
 ```
 
 升级安装必须同签名，报签名冲突就先卸载旧版再装。
