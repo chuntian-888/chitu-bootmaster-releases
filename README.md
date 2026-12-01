@@ -21,7 +21,7 @@
 <p>
   <a href="https://github.com/chuntian-888/chitu-bootmaster"><b>💻 源码仓库</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.106</b></a>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.109</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本</b></a>
 </p>
@@ -36,7 +36,8 @@
 
 | 版本 | 说明 | 大小 |
 | --- | --- | --- |
-| [**v1.9.108**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.108) | 当前版 · 「选择操作」弹窗常用项置顶（启动应用 / 等待 N 秒） | **0.44 MB** |
+| [**v1.9.109**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.109) | 当前版 · 「开机附加动作」里进度浮窗置顶 | **0.44 MB** |
+| [v1.9.108](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.108) | 「选择操作」弹窗常用项置顶（启动应用 / 等待 N 秒） | 0.44 MB |
 | [v1.9.107](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.107) | 浮窗加「停」按钮，可中途中止开机任务 | 0.44 MB |
 | [v1.9.106](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.106) | 系统自带字体 · 日志 5 MB 自动清理 · 包体 0.42 MB | 0.42 MB |
 | [v1.9.105](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.105) | 侧栏改版 · 内置字体最后一版（对照 / 回滚用） | 9.81 MB |
@@ -54,7 +55,7 @@
 
 ### 完整版本时间线
 
-**2026-11-26 → 12-01，共 102 个 APK、101 个版本，全在 Releases 里。**
+**2026-11-26 → 12-01，共 103 个 APK、102 个版本，全在 Releases 里。**
 
 | 阶段 | 版本跨度 | 主线 |
 | --- | --- | --- |
@@ -63,7 +64,7 @@
 | 迭代期 | v1.9.0 – v1.9.97 | 快捷应用卡片、原厂界面直达、云盘登录浏览、内存清理规则、UI 逐版微调 |
 | 瘦身期 | v1.9.98 – v1.9.106 | 蓝奏云上传/下载链路打通，字体从内置改系统，包体 13.63 → 10.29 → 0.42 MB |
 | 遥控期 | v1.9.107 | 进度浮窗加「停」按钮，随时中止开机流程 |
-| 顺手期 | v1.9.108 | 「选择操作」弹窗把「启动应用 / 等待 N 秒」提到最前 |
+| 顺手期 | v1.9.108 – v1.9.109 | 常用项置顶：弹窗里「启动应用 / 等待 N 秒」提前，设置页里「启动进度浮窗」提前 |
 
 > v1.6.1 之前的应用名是「赤兔启航」，之后统一叫「赤兔自启」。文件名统一为 `chitu_v<版本>_x86.apk`（GitHub 的附件名不支持中文，只能英文）。
 
@@ -78,7 +79,7 @@
 **电脑上装**（车机已开 USB 调试）：
 
 ```bash
-adb install -r -t chitu_v1.9.106_x86.apk
+adb install -r -t chitu_v1.9.109_x86.apk
 ```
 
 升级安装必须同签名，报签名冲突就先卸载旧版再装。
