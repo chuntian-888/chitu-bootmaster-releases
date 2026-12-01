@@ -21,7 +21,7 @@
 <p>
   <a href="https://github.com/chuntian-888/chitu-bootmaster"><b>💻 源码仓库</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.110</b></a>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.111</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本</b></a>
 </p>
@@ -36,7 +36,8 @@
 
 | 版本 | 说明 | 大小 |
 | --- | --- | --- |
-| [**v1.9.110**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.110) | 当前版 · 侧栏底部重做成一张「身份卡」 | **0.44 MB** |
+| [**v1.9.111**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.111) | 当前版 · 新增启动过程「屏幕氛围灯」，四边环流内发光 | **0.44 MB** |
+| [v1.9.110](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.110) | 侧栏底部重做成一张「身份卡」 | 0.44 MB |
 | [v1.9.109](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.109) | 「开机附加动作」里进度浮窗置顶 | 0.44 MB |
 | [v1.9.108](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.108) | 「选择操作」弹窗常用项置顶（启动应用 / 等待 N 秒） | 0.44 MB |
 | [v1.9.107](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.107) | 浮窗加「停」按钮，可中途中止开机任务 | 0.44 MB |
@@ -56,7 +57,7 @@
 
 ### 完整版本时间线
 
-**2026-11-26 → 12-01，共 104 个 APK、103 个版本，全在 Releases 里。**
+**2026-11-26 → 12-01，共 105 个 APK、104 个版本，全在 Releases 里。**
 
 | 阶段 | 版本跨度 | 主线 |
 | --- | --- | --- |
@@ -80,7 +81,7 @@
 **电脑上装**（车机已开 USB 调试）：
 
 ```bash
-adb install -r -t chitu_v1.9.110_x86.apk
+adb install -r -t chitu_v1.9.111_x86.apk
 ```
 
 升级安装必须同签名，报签名冲突就先卸载旧版再装。
