@@ -19,32 +19,49 @@
 </p>
 
 <p>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster"><b>💻 源码仓库</b></a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.106</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本（9 个）</b></a>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本</b></a>
 </p>
 
 </div>
 
-> 这里是 **安装包下载专区**，只放成品 APK。源码与调试资料在私有仓库，不在公开范围。
+> **安装包下载专区**。源码、构建脚本、调试记录在 👉 [**chitu-bootmaster**](https://github.com/chuntian-888/chitu-bootmaster)，这里只放成品 APK。
 
 ## 下载
 
-进 [**Releases**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases) 页，点 Assets 里的 APK 直接下：
+进 [**Releases**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases) 页，点 Assets 里的 APK 直接下，**无需登录 GitHub**。
 
 | 版本 | 说明 | 大小 |
 | --- | --- | --- |
 | [**v1.9.106**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.106) | 当前版 · 系统自带字体 · 日志 5 MB 自动清理 | **0.42 MB** |
 | [v1.9.105](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.105) | 侧栏改版 · 内置字体最后一版（对照 / 回滚用） | 9.81 MB |
-| [v1.9.104](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.104) | 内存清理页收紧 | 9.81 MB |
-| [v1.9.103](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.103) | 快捷应用卡片改横向布局 | 9.81 MB |
 | [v1.9.102](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.102) | 字体瘦身 · 13.63 → 10.29 MB | 9.81 MB |
 | [v1.9.101](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.101) | 修蓝奏云验证页卡住 | 13.01 MB |
 | [v1.9.100](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.100) | 蓝奏云上传按钮 | 13.00 MB |
-| [v1.9.99](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.99) | 上传按钮首版 | 13.00 MB |
-| [v1.9.98](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.98) | 蓝奏云下载改造 | 13.00 MB |
+| [v1.9.98](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.98) | 蓝奏云下载改造（Cookie + WebView 过验证） | 13.00 MB |
+| [v1.9.0](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.0) | 1.9 系列起点 · 侧栏导航成型 | 12.94 MB |
+| [v1.8.0](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.8.0) | 网络存储页 | 12.64 MB |
+| [v1.7.0](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.7.0) | 运行日志页 | 12.64 MB |
+| [v1.6.1](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.6.1) | 改名「赤兔自启」 | 12.64 MB |
+| [v1.2.0](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.2.0) | 最早的「赤兔启航」版本 | 15.60 MB |
 
-每个 Release 的说明里都写了 MD5 和字节数，下完可对一下。
+每个 Release 的说明里都写了 **MD5 和字节数**，下完可以对一下。
+
+### 完整版本时间线
+
+**2026-11-26 → 12-01，共 100 个 APK、99 个版本，全在 Releases 里。**
+
+| 阶段 | 版本跨度 | 主线 |
+| --- | --- | --- |
+| 启航期 | v1.2.0 – v1.5.1 | 从零搭开机自启框架：BOOT_COMPLETED 接收、任务编排、悬浮窗权限、内存清理雏形 |
+| 定型期 | v1.6.1 – v1.8.0 | 改名「赤兔自启」，加运行日志页、网络存储页，侧栏六页结构成型 |
+| 迭代期 | v1.9.0 – v1.9.97 | 快捷应用卡片、原厂界面直达、云盘登录浏览、内存清理规则、UI 逐版微调 |
+| 瘦身期 | v1.9.98 – v1.9.106 | 蓝奏云上传/下载链路打通，字体从内置改系统，包体 13.63 → 10.29 → 0.42 MB |
+
+> v1.6.1 之前的应用名是「赤兔启航」，之后统一叫「赤兔自启」。文件名统一为 `chitu_v<版本>_x86.apk`（GitHub 的附件名不支持中文，只能英文）。
 
 ## 安装
 
@@ -56,7 +73,7 @@
 adb install -r -t chitu_v1.9.106_x86.apk
 ```
 
-升级安装必须同签名；报签名冲突就先卸载旧版再装。
+升级安装必须同签名，报签名冲突就先卸载旧版再装。
 
 ## 装好之后
 
