@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/platform-Android%208.0%20x86-3DDC84?logo=android&logoColor=white">
   <img src="https://img.shields.io/badge/client-Haval%20Chitu%2012.3%22-7B61FF">
   <img src="https://img.shields.io/github/v/release/chuntian-888/chitu-bootmaster-releases?label=latest&color=2EA043">
-  <img src="https://img.shields.io/badge/size-0.42%20MB-2EA043">
+  <img src="https://img.shields.io/badge/size-0.44%20MB-2EA043">
   <img src="https://img.shields.io/badge/package-com.chitu.bootmaster-0A66C2">
   <img src="https://img.shields.io/badge/license-Personal%20Use-black">
 </p>
@@ -21,7 +21,7 @@
 <p>
   <a href="https://github.com/chuntian-888/chitu-bootmaster"><b>💻 源码仓库</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.117</b></a>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.118</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本</b></a>
 </p>
@@ -36,7 +36,8 @@
 
 | 版本 | 说明 | 大小 |
 | --- | --- | --- |
-| [**v1.9.117**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.117) | 当前版 · 氛围灯画法重做：ADD 混合 + 10 层柔光 + 同色系配色，修彩虹色相 bug | **0.44 MB** |
+| [**v1.9.118**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.118) | 当前版 · 氛围灯转低饱和柔光：7 配色 × 11 样式 + 4 套一键风格，配色/样式改点开选 | **0.44 MB** |
+| [v1.9.117](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.117) | 氛围灯画法重做：ADD 混合 + 10 层柔光 + 同色系配色，修彩虹色相 bug | **0.44 MB** |
 | [v1.9.116](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.116) |  氛围灯 7 种样式（环流 / 彗星 / 双追 / 镜面 / 彩虹 / 呼吸 / 电子流） | **0.44 MB** |
 | [v1.9.115](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.115) | 撤掉 Kotlin 回纯 Java，包体 1.01 → 0.44 MB | 0.44 MB |
 | [v1.9.114](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.114) | 定位体系：日志坐标 / 崩溃守门人 / 区段地图 | 1.02 MB |
@@ -63,7 +64,7 @@
 
 ### 完整版本时间线
 
-**2026-11-26 → 12-02，共 111 个 APK、110 个版本，全在 Releases 里。**
+**2026-11-26 → 12-02，共 112 个 APK、111 个版本，全在 Releases 里。**
 
 | 阶段 | 版本跨度 | 主线 |
 | --- | --- | --- |
@@ -79,6 +80,7 @@
 | 回正期 | v1.9.115 | 撤掉 Kotlin 回纯 Java，APK 1.01 → 0.44 MB；C++ 层保留 4 KB |
 | 灯带期 | v1.9.116 | 氛围灯 7 种样式 + 设置页试看；光带压到屏高 5.5%、贴边 4px 亮线 |
 | 灯带期 2 | v1.9.117 | 画法推倒重来：ADD 混合 + 10 层连续衰减 + 同色系配色；修彩虹色相 0~1 的 bug |
+| 灯带期 3 | v1.9.118 | 转低饱和柔光：S 压到 0.52、11 种样式（新增柔焦/流光/四角/上下）、4 套一键风格，配色与样式改点开列表选 |
 
 > v1.6.1 之前的应用名是「赤兔启航」，之后统一叫「赤兔自启」。文件名统一为 `chitu_v<版本>_x86.apk`（GitHub 的附件名不支持中文，只能英文）。
 
@@ -93,7 +95,7 @@
 **电脑上装**（车机已开 USB 调试）：
 
 ```bash
-adb install -r -t chitu_v1.9.117_x86.apk
+adb install -r -t chitu_v1.9.118_x86.apk
 ```
 
 升级安装必须同签名，报签名冲突就先卸载旧版再装。
