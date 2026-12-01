@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/platform-Android%208.0%20x86-3DDC84?logo=android&logoColor=white">
   <img src="https://img.shields.io/badge/client-Haval%20Chitu%2012.3%22-7B61FF">
   <img src="https://img.shields.io/github/v/release/chuntian-888/chitu-bootmaster-releases?label=latest&color=2EA043">
-  <img src="https://img.shields.io/badge/size-0.46%20MB-2EA043">
+  <img src="https://img.shields.io/badge/size-0.45%20MB-2EA043">
   <img src="https://img.shields.io/badge/package-com.chitu.bootmaster-0A66C2">
   <img src="https://img.shields.io/badge/license-Personal%20Use-black">
 </p>
@@ -21,7 +21,7 @@
 <p>
   <a href="https://github.com/chuntian-888/chitu-bootmaster"><b>💻 源码仓库</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.125</b></a>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.126</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本</b></a>
 </p>
@@ -36,7 +36,8 @@
 
 | 版本 | 说明 | 大小 |
 | --- | --- | --- |
-| [**v1.9.125**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.125) | 当前版 · 氛围灯新增「音乐律动」独立开关 + 「律动 / 律动波」：播放时四边灯跟着节奏跳，暂停就停 | **0.46 MB** |
+| [**v1.9.126**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.126) | 当前版 · 屏幕最下沿一排细竖条常驻：播歌时随音乐高低摆，暂停落回一条线，独立开关 | **0.45 MB** |
+| [v1.9.125](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.125) | 氛围灯新增「音乐律动」独立开关 + 「律动 / 律动波」：播放时四边灯跟着节奏跳，暂停就停 | 0.46 MB |
 | [**v1.9.124**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.124) | 设置页氛围灯预览缩到内容区 52% / 屏高 30% 并居中；更新弹窗去掉重复的「· 」 | **0.46 MB** |
 | [v1.9.123](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.123) | 氛围灯新增「跑马线」：等距短色块绕边跑（照 Muviz Edge）+ 周长按弧长等分 + 预览框 16:9 自适应 | **0.46 MB** |
 | [v1.9.121](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.121) | 氛围灯实时预览：设置页内嵌 16:9 预览 + 配色色块 + 样式缩略图 | **0.44 MB** |
