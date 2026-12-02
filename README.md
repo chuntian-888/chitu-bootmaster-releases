@@ -21,7 +21,7 @@
 <p>
   <a href="https://github.com/chuntian-888/chitu-bootmaster"><b>💻 源码仓库</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.128</b></a>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.129</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本</b></a>
 </p>
@@ -36,7 +36,8 @@
 
 | 版本 | 说明 | 大小 |
 | --- | --- | --- |
-| [**v1.9.128**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.128) | 当前版 · 氛围灯新增「波浪」三类（波浪 / 波浪·双 / 波浪·上下），摆幅吃音乐能量；样式列表分四组 | **0.45 MB** |
+| [**v1.9.129**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.129) | 当前版 · 媒体音量滑条拖动即刻真改系统媒体流，上限取运行时最大值，下方显示当前系统音量 | **0.45 MB** |
+| [v1.9.128](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.128) | 氛围灯新增「波浪」三类（波浪 / 波浪·双 / 波浪·上下），摆幅吃音乐能量；样式列表分四组 | 0.45 MB |
 | [v1.9.127](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.127) | 律动条外观可调：位置（贴底/贴顶）、长度（60/80/100%）、厚度（薄/中/厚），改完即时生效 | 0.45 MB |
 | [v1.9.126](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.126) | 屏幕最下沿一排细竖条常驻：播歌时随音乐高低摆，暂停落回一条线，独立开关 | 0.45 MB |
 | [v1.9.125](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/v1.9.125) | 氛围灯新增「音乐律动」独立开关 + 「律动 / 律动波」：播放时四边灯跟着节奏跳，暂停就停 | 0.46 MB |
