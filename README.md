@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/platform-Android%208.0%20x86-3DDC84?logo=android&logoColor=white">
   <img src="https://img.shields.io/badge/client-Haval%20Chitu%2012.3%22-7B61FF">
   <img src="https://img.shields.io/github/v/release/chuntian-888/chitu-bootmaster-releases?label=latest&color=2EA043">
-  <img src="https://img.shields.io/badge/size-0.45%20MB-2EA043">
+  <img src="https://img.shields.io/badge/size-0.47%20MB-2EA043">
   <img src="https://img.shields.io/badge/package-com.chitu.bootmaster-0A66C2">
   <img src="https://img.shields.io/badge/license-Personal%20Use-black">
 </p>
@@ -21,7 +21,7 @@
 <p>
   <a href="https://github.com/chuntian-888/chitu-bootmaster"><b>💻 源码仓库</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.140</b></a>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.142</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本</b></a>
 </p>
@@ -36,7 +36,9 @@
 
 | 版本 | 说明 | 大小 |
 | --- | --- | --- |
-| [**v1.9.140**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.140) | 当前版 · 试看 8 秒挪进「外观」组、排在「方向与厚度」下：改完样式抬眼就能点亮，不用往下滚一屏 | **0.47 MB** |
+| [**v1.9.142**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.142) | 当前版 · 律动条两件正事：修好「媒体会话」判据（暂停 0.7s 就断、0.3s 隐没），条身重做成干净冷白胶囊（约 94 根、条宽 5px、铺满全宽、圆角、无灰框） | **0.47 MB** |
+| [**v1.9.141**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.141) | 上一版 · 铺满整条底边 + 圆角 + 新增媒体会话判据与「音频判据」自查行 | **0.47 MB** |
+| [v1.9.140](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.140) | 旧版 · 试看 8 秒挪进「外观」组、排在「方向与厚度」下：改完样式抬眼就能点亮，不用往下滚一屏 | **0.47 MB** |
 | [**v1.9.139**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.139) | 上一版 · 律动条重画：80 根、条宽 3px、缝 6.7px，条距压紧连成带；常态低伏 + 零星冲刺；暂停仍隐身 | **0.47 MB** |
 | [**v1.9.138**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.138) | 上一版 · 暂停判据改看播放器的真实状态：状态不是「正在播放」就算没歌，0.45s 后整块淡出、连基线都不画 | **0.47 MB** |
 | [**v1.9.137**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.137) | 上一版 · 暂停即隐身：没放歌 0.9s 后整块淡出到完全不可见（连基线都不画），恢复播放立刻淡回 | **0.47 MB** |
