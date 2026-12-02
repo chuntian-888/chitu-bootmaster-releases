@@ -21,7 +21,7 @@
 <p>
   <a href="https://github.com/chuntian-888/chitu-bootmaster"><b>💻 源码仓库</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.139</b></a>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.140</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本</b></a>
 </p>
@@ -36,7 +36,8 @@
 
 | 版本 | 说明 | 大小 |
 | --- | --- | --- |
-| [**v1.9.139**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.139) | 当前版 · 律动条重画：80 根、条宽 3px、缝 6.7px，条距压紧连成带；常态低伏 + 零星冲刺；暂停仍隐身 | **0.47 MB** |
+| [**v1.9.140**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.140) | 当前版 · 试看 8 秒挪进「外观」组、排在「方向与厚度」下：改完样式抬眼就能点亮，不用往下滚一屏 | **0.47 MB** |
+| [**v1.9.139**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.139) | 上一版 · 律动条重画：80 根、条宽 3px、缝 6.7px，条距压紧连成带；常态低伏 + 零星冲刺；暂停仍隐身 | **0.47 MB** |
 | [**v1.9.138**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.138) | 上一版 · 暂停判据改看播放器的真实状态：状态不是「正在播放」就算没歌，0.45s 后整块淡出、连基线都不画 | **0.47 MB** |
 | [**v1.9.137**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.137) | 上一版 · 暂停即隐身：没放歌 0.9s 后整块淡出到完全不可见（连基线都不画），恢复播放立刻淡回 | **0.47 MB** |
 | [v1.9.136](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.136) | 通用包：四套 ABI 全带（x86 / x86_64 / armv7 / arm64），车机、手机、模拟器一个包装，修 ARM 手机「不兼容」拒装 | **0.47 MB** |
