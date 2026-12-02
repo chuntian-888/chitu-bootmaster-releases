@@ -21,7 +21,7 @@
 <p>
   <a href="https://github.com/chuntian-888/chitu-bootmaster"><b>💻 源码仓库</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.135</b></a>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.136</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本</b></a>
 </p>
@@ -36,7 +36,8 @@
 
 | 版本 | 说明 | 大小 |
 | --- | --- | --- |
-| [**v1.9.135**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.135) | 当前版 · 底部那排律动条重画：30 根柱子 → 48 根细光条，条间加柔光雾连成光带，峰值残影 + 行波相位 + 能量呼吸底座 | **0.46 MB** |
+| [**v1.9.136**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.136) | 当前版 · 通用包：四套 ABI 全带（x86 / x86_64 / armv7 / arm64），车机、手机、模拟器一个包装，修 ARM 手机「不兼容」拒装 | **0.47 MB** |
+| [v1.9.135](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.135) | 底部那排律动条重画：30 根柱子 → 48 根细光条，条间加柔光雾连成光带，峰值残影 + 行波相位 + 能量呼吸底座 | **0.46 MB** |
 | [v1.9.134](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.134) | 氛围灯段重排：方向与厚度合一行、加「外观 / 跟音乐」分组、说明压成一行短句、选律动自动开时开关视觉同步 | **0.46 MB** |
 | [v1.9.132](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.132) | 样式备注全改大白话并标【绕屏一圈】等标签、缩略图修掉圆角裁切不再全黑、音乐律动「没放歌整圈淡出」、修冷启动开关不生效 | **0.46 MB** |
 | [v1.9.131](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.131) | 氛围灯「绕屏一圈」补细节：绕行方向（顺/逆）+ 线条厚度 40~220% 滑条 + 贴边柔光 + 彗星长拖尾 | **0.46 MB** |
@@ -78,7 +79,7 @@
 
 ### 完整版本时间线
 
-**2026-11-26 → 12-02，共 128 个 APK、127 个版本，全在 Releases 里。**
+**2026-11-26 → 12-02，共 129 个 APK、128 个版本，全在 Releases 里。**
 
 | 阶段 | 版本跨度 | 主线 |
 | --- | --- | --- |
