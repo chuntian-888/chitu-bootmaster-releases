@@ -21,7 +21,7 @@
 <p>
   <a href="https://github.com/chuntian-888/chitu-bootmaster"><b>💻 源码仓库</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.147</b></a>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.148</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本</b></a>
 </p>
@@ -36,8 +36,9 @@
 
 | 版本 | 说明 | 大小 |
 | --- | --- | --- |
-| [**v1.9.147**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.147) | 当前版 · 图标换成「白车 + 蓝天」：车还是那台赤兔，只把底换成自上而下的天空渐变（#093468 → #2575B7 → #70B6E6），车在前、天色在后；灰度下白车与中灰天空差 ~125，48px 缩略仍认得出 SUV | **0.31 MB** |
-| [**v1.9.146**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.146) | 上一版 · 律动条跟随「我的配色」：专辑封面取到的三色，氛围灯 / 音乐律动 / 底部律动条同一套；条子按横向位置在左中右三色间过渡，切回预设即恢复冷白 | **0.31 MB** |
+| [**v1.9.148**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.148) | 当前版 · 跟着歌换色：切下一首自动重读新封面，取三色后桌面氛围灯与底部律动条当场换，不用再手动点「从专辑封面取色」；只动「我的配色」三色，不碰主题与样式 | **0.31 MB** |
+| [**v1.9.147**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.147) | 上一版 · 图标换成「白车 + 蓝天」：车还是那台赤兔，只把底换成自上而下的天空渐变（#093468 → #2575B7 → #70B6E6），车在前、天色在后；灰度下白车与中灰天空差 ~125，48px 缩略仍认得出 SUV | **0.31 MB** |
+| [**v1.9.146**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.146) | 律动条跟随「我的配色」：专辑封面取到的三色，氛围灯 / 音乐律动 / 底部律动条同一套；条子按横向位置在左中右三色间过渡，切回预设即恢复冷白 | **0.31 MB** |
 | [**v1.9.145**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.145) | 上一版 · 图标重做：车形保留，背景换成深蓝黑径向柔光底，转灰度反而更清楚；前景转 WebP、背景走 XML 渐变，五档合计 45KB | **0.31 MB** |
 | [**v1.9.144**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.144) | 上一版 · 图标换过「白环 + 闪电」（方向已弃用，这版回到车形）；自适应图标补 monochrome 层 | **0.29 MB** |
 | [**v1.9.143**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.143) | 上一版 · 新增「颜色自定义专区」：14 套三色预设 + 收藏（上限 24 套）+ 从专辑封面取色 + 手动调色，选中即写「氛围灯 · 我的配色」；顺带修好弹窗长列表内部滚动 | **0.48 MB** |
@@ -90,7 +91,7 @@
 
 ### 完整版本时间线
 
-**2026-11-26 → 12-02，共 133 个 APK、132 个版本，全在 Releases 里。**
+**2026-11-26 → 12-02，共 134 个 APK、133 个版本，全在 Releases 里。**
 
 | 阶段 | 版本跨度 | 主线 |
 | --- | --- | --- |
