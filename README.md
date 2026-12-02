@@ -21,7 +21,7 @@
 <p>
   <a href="https://github.com/chuntian-888/chitu-bootmaster"><b>💻 源码仓库</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.149</b></a>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.150</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本</b></a>
 </p>
@@ -36,7 +36,8 @@
 
 | 版本 | 说明 | 大小 |
 | --- | --- | --- |
-| [**v1.9.149**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.149) | 当前版 · 律动条可调密度与条宽：「律动条外观」从三段扩到五段（位置 / 长度 / 厚度 / 密度·条间距 / 条宽）；密度疏约 60 根、标准约 94 根、密约 133 根（1600 宽屏），条宽细 / 中 / 粗占节距 20% / 30% / 42%，改完当场重算，不拆浮层；默认仍是标准 + 中宽，观感与上一版一致 | **0.31 MB** |
+| [**v1.9.150**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.150) | 当前版 · 界面文案全改成人话，功能一处没动：「音频判据」改名「播放状态识别」（这名字以前没人看得懂），「试看 8 秒」改名「预览效果」；氛围灯风格 / 配色 / 颜色自定义专区 / 跟着当前歌曲换色 / 样式 / 方向与厚度 六条副标题重写；律动条胶囊从「底部 · 全宽 · 厚 · 中/中」改成「贴底 · 满宽 · 中厚 · 标准 · 中条」；密度不再写死三档根数 | **0.31 MB** |
+| [**v1.9.149**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.149) | 上一版 · 律动条可调密度与条宽：「律动条外观」从三段扩到五段（位置 / 长度 / 厚度 / 密度·条间距 / 条宽）；密度疏约 60 根、标准约 94 根、密约 133 根（1600 宽屏），条宽细 / 中 / 粗占节距 20% / 30% / 42%，改完当场重算，不拆浮层；默认仍是标准 + 中宽，观感与上一版一致 | **0.31 MB** |
 | [**v1.9.148**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.148) | 上一版 · 跟着歌换色：切下一首自动重读新封面，取三色后桌面氛围灯与底部律动条当场换，不用再手动点「从专辑封面取色」；只动「我的配色」三色，不碰主题与样式 | **0.31 MB** |
 | [**v1.9.147**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.147) | 上一版 · 图标换成「白车 + 蓝天」：车还是那台赤兔，只把底换成自上而下的天空渐变（#093468 → #2575B7 → #70B6E6），车在前、天色在后；灰度下白车与中灰天空差 ~125，48px 缩略仍认得出 SUV | **0.31 MB** |
 | [**v1.9.146**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.146) | 律动条跟随「我的配色」：专辑封面取到的三色，氛围灯 / 音乐律动 / 底部律动条同一套；条子按横向位置在左中右三色间过渡，切回预设即恢复冷白 | **0.31 MB** |
@@ -92,7 +93,7 @@
 
 ### 完整版本时间线
 
-**2026-11-26 → 12-03，共 135 个 APK、134 个版本，全在 Releases 里。**
+**2026-11-26 → 12-03，共 136 个 APK、135 个版本，全在 Releases 里。**
 
 | 阶段 | 版本跨度 | 主线 |
 | --- | --- | --- |
