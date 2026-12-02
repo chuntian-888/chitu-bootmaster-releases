@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/platform-Android%208.0%20x86-3DDC84?logo=android&logoColor=white">
   <img src="https://img.shields.io/badge/client-Haval%20Chitu%2012.3%22-7B61FF">
   <img src="https://img.shields.io/github/v/release/chuntian-888/chitu-bootmaster-releases?label=latest&color=2EA043">
-  <img src="https://img.shields.io/badge/size-0.29%20MB-2EA043">
+  <img src="https://img.shields.io/badge/size-0.31%20MB-2EA043">
   <img src="https://img.shields.io/badge/package-com.chitu.bootmaster-0A66C2">
   <img src="https://img.shields.io/badge/license-Personal%20Use-black">
 </p>
@@ -21,7 +21,7 @@
 <p>
   <a href="https://github.com/chuntian-888/chitu-bootmaster"><b>💻 源码仓库</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.144</b></a>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.145</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本</b></a>
 </p>
@@ -36,7 +36,8 @@
 
 | 版本 | 说明 | 大小 |
 | --- | --- | --- |
-| [**v1.9.144**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.144) | 当前版 · 换新图标：深底 + 白环 + 闪电，只有两级亮度，车机转黑白也不糊；自适应图标补 monochrome 层；体积 503KB → 293KB | **0.29 MB** |
+| [**v1.9.145**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.145) | 当前版 · 图标重做：车形保留，背景换成深蓝黑径向柔光底，转灰度反而更清楚；前景转 WebP、背景走 XML 渐变，五档合计 45KB | **0.31 MB** |
+| [**v1.9.144**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.144) | 上一版 · 图标换过「白环 + 闪电」（方向已弃用，这版回到车形）；自适应图标补 monochrome 层 | **0.29 MB** |
 | [**v1.9.143**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.143) | 上一版 · 新增「颜色自定义专区」：14 套三色预设 + 收藏（上限 24 套）+ 从专辑封面取色 + 手动调色，选中即写「氛围灯 · 我的配色」；顺带修好弹窗长列表内部滚动 | **0.48 MB** |
 | [**v1.9.142**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.142) | 上一版 · 律动条两件正事：修好「媒体会话」判据（暂停 0.7s 就断、0.3s 隐没），条身重做成干净冷白胶囊（约 94 根、条宽 5px、铺满全宽、圆角、无灰框） | **0.47 MB** |
 | [**v1.9.141**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.141) | 上一版 · 铺满整条底边 + 圆角 + 新增媒体会话判据与「音频判据」自查行 | **0.47 MB** |
@@ -87,7 +88,7 @@
 
 ### 完整版本时间线
 
-**2026-11-26 → 12-02，共 130 个 APK、129 个版本，全在 Releases 里。**
+**2026-11-26 → 12-02，共 131 个 APK、130 个版本，全在 Releases 里。**
 
 | 阶段 | 版本跨度 | 主线 |
 | --- | --- | --- |
