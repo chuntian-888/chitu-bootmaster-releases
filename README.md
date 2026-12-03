@@ -21,7 +21,7 @@
 <p>
   <a href="https://github.com/chuntian-888/chitu-bootmaster"><b>💻 源码仓库</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.163</b></a>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.164</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本</b></a>
 </p>
@@ -36,7 +36,8 @@
 
 | 版本 | 说明 | 大小 |
 | --- | --- | --- |
-| [**v1.9.163**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.163) | 当前版 · 检查更新的下载改在 APP 内就地进行：窗口里自绘进度条实时走百分比，下完就地「立即安装」，不再往通知栏扔；高级设置页底那句重复小字删掉 | **0.33 MB** |
+| [**v1.9.164**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.164) | 当前版 · 入口行的「打开」改成「检查更新」，点一下就开窗并立刻查，查完入口行跟着变「升级到 vX」 | **0.33 MB** |
+| [**v1.9.163**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.163) | 旧版 · 检查更新的下载改在 APP 内就地进行：窗口里自绘进度条实时走百分比，下完就地「立即安装」，不再往通知栏扔；高级设置页底那句重复小字删掉 | **0.33 MB** |
 | [**v1.9.162**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.162) | 旧版 · 侧栏身份卡删掉「开机一把过」收成窄条；「版本与更新」收成一行入口，点开是独立窗口，窗口内查更新、下载安装 | **0.33 MB** |
 | [**v1.9.161**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.161) | 旧版 · 检查更新改为顺手自动查：进「高级设置」静默查一次（12 小时不重复），有新版会在「版本与更新」卡片上标出并给「升级到 vX」 | **0.33 MB** |
 | [**v1.9.160**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.160) | 旧版 · 新增「检查更新」：没有服务器，直接读 GitHub Releases（api.github.com），不通退回 jsDelivr 的 version.json；有新版可一键下载并安装，另有蓝奏备用 | **0.33 MB** |
