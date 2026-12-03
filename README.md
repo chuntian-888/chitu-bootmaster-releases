@@ -21,7 +21,7 @@
 <p>
   <a href="https://github.com/chuntian-888/chitu-bootmaster"><b>💻 源码仓库</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.161</b></a>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.162</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本</b></a>
 </p>
@@ -36,8 +36,9 @@
 
 | 版本 | 说明 | 大小 |
 | --- | --- | --- |
-| [**v1.9.161**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.161) | 当前版 · 检查更新改为顺手自动查：进「高级设置」静默查一次（12 小时不重复），有新版会在「版本与更新」卡片上标出并给「升级到 vX」 | **0.33 MB** |
-| [**v1.9.160**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.160) | 上一版 · 新增「检查更新」：没有服务器，直接读 GitHub Releases（api.github.com），不通退回 jsDelivr 的 version.json；有新版可一键下载并安装，另有蓝奏备用 | **0.33 MB** |
+| [**v1.9.162**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.162) | 当前版 · 侧栏身份卡删掉「开机一把过」收成窄条；「版本与更新」收成一行入口，点开是独立窗口，窗口内查更新、下载安装 | **0.33 MB** |
+| [**v1.9.161**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.161) | 旧版 · 检查更新改为顺手自动查：进「高级设置」静默查一次（12 小时不重复），有新版会在「版本与更新」卡片上标出并给「升级到 vX」 | **0.33 MB** |
+| [**v1.9.160**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.160) | 旧版 · 新增「检查更新」：没有服务器，直接读 GitHub Releases（api.github.com），不通退回 jsDelivr 的 version.json；有新版可一键下载并安装，另有蓝奏备用 | **0.33 MB** |
 | [**v1.9.159**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.159) | 旧版 · 调试预览新增演示信号（16 段合成频谱 + 2.4 秒节拍包络），页内预览与放大窗没放歌也一直在动；桌面真律动条仍跟播放器走 | **0.33 MB** |
 | [**v1.9.158**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.158) | 旧版 · 律动条页预览加高（最高 184dp）并新增「放大查看」窗口，按高度档位放大到 130~340dp 实时预览；侧栏身份卡由 236 收到 168，给七项导航让位；页内配色说明改准（跟专辑封面） | **0.32 MB** |
 | [**v1.9.157**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.157) | 上一版 · 波形带配色照旧跟专辑封面走，新增 glowUp 提亮：三色明度不低于 0.88、饱和不低于 0.62，深色/黑白封面下丝带也不会发闷成一条脏线 | **0.32 MB** |
