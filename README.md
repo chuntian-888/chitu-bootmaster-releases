@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/platform-Android%208.0%20x86-3DDC84?logo=android&logoColor=white">
   <img src="https://img.shields.io/badge/client-Haval%20Chitu%2012.3%22-7B61FF">
   <img src="https://img.shields.io/github/v/release/chuntian-888/chitu-bootmaster-releases?label=latest&color=2EA043">
-  <img src="https://img.shields.io/badge/size-0.32%20MB-2EA043">
+  <img src="https://img.shields.io/badge/size-0.33%20MB-2EA043">
   <img src="https://img.shields.io/badge/package-com.chitu.bootmaster-0A66C2">
   <img src="https://img.shields.io/badge/license-Personal%20Use-black">
 </p>
@@ -21,7 +21,7 @@
 <p>
   <a href="https://github.com/chuntian-888/chitu-bootmaster"><b>💻 源码仓库</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.153</b></a>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.154</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本</b></a>
 </p>
@@ -36,8 +36,9 @@
 
 | 版本 | 说明 | 大小 |
 | --- | --- | --- |
-| [**v1.9.153**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.153) | 当前版 · 左侧栏重排：六个菜单项按剩余高度均分铺满（行高约 82），把原来压在菜单下的大空白变成行间距，盲点热区一起变大；底部身份卡加高贴底、底色提亮一档配细边框，标题放大到 28、中间一行大字「开机一把过」，版本与平台压成最底一行 13/12 号灰字、去掉紫色胶囊；左上品牌方块换成白色「赤」字 | **0.32 MB** |
-| [**v1.9.152**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.152) | 上一版 · 律动条多了「波形带」形态：第六段「形态」可切柱状 / 波形带，波形带把每根条的顶连成一条起伏曲线、下面整片填充，底灰蓝 / 中亮蓝 / 顶纯白三层一眼分开，两遍平滑避免针尖锯齿；高度三档也修到能真到屏幕一半（低 14% / 中 33% / 高 50%，去掉 240px 硬夹与竖屏尺寸 bug），高档常态抬到中线；柱状条同步改三段配色 | **0.32 MB** |
+| [**v1.9.154**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.154) | 当前版 · 律动条从高级设置里拎出来，侧栏在「网络存储」下单独一项（频谱图标）：上面是「底部律动条」总开关，下面一页摆开贴哪边 / 长度 / 高度 / 密度 / 条宽 / 形态六组，点一下当场生效；高级设置里重复的两行已去掉 | **0.33 MB** |
+| [**v1.9.153**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.153) | 上一版 · 左侧栏重排：六个菜单项按剩余高度均分铺满（行高约 82），把原来压在菜单下的大空白变成行间距，盲点热区一起变大；底部身份卡加高贴底、底色提亮一档配细边框，标题放大到 28、中间一行大字「开机一把过」，版本与平台压成最底一行 13/12 号灰字、去掉紫色胶囊；左上品牌方块换成白色「赤」字 | **0.32 MB** |
+| [**v1.9.152**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.152) | 旧版 · 律动条多了「波形带」形态：第六段「形态」可切柱状 / 波形带，波形带把每根条的顶连成一条起伏曲线、下面整片填充，底灰蓝 / 中亮蓝 / 顶纯白三层一眼分开，两遍平滑避免针尖锯齿；高度三档也修到能真到屏幕一半（低 14% / 中 33% / 高 50%，去掉 240px 硬夹与竖屏尺寸 bug），高档常态抬到中线；柱状条同步改三段配色 | **0.32 MB** |
 | [**v1.9.150**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.150) | 上一版 · 界面文案全改成人话，功能一处没动：「音频判据」改名「播放状态识别」（这名字以前没人看得懂），「试看 8 秒」改名「预览效果」；氛围灯风格 / 配色 / 颜色自定义专区 / 跟着当前歌曲换色 / 样式 / 方向与厚度 六条副标题重写；律动条胶囊从「底部 · 全宽 · 厚 · 中/中」改成「贴底 · 满宽 · 中厚 · 标准 · 中条」；密度不再写死三档根数 | **0.31 MB** |
 | [**v1.9.149**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.149) | 上一版 · 律动条可调密度与条宽：「律动条外观」从三段扩到五段（位置 / 长度 / 厚度 / 密度·条间距 / 条宽）；密度疏约 60 根、标准约 94 根、密约 133 根（1600 宽屏），条宽细 / 中 / 粗占节距 20% / 30% / 42%，改完当场重算，不拆浮层；默认仍是标准 + 中宽，观感与上一版一致 | **0.31 MB** |
 | [**v1.9.148**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.148) | 上一版 · 跟着歌换色：切下一首自动重读新封面，取三色后桌面氛围灯与底部律动条当场换，不用再手动点「从专辑封面取色」；只动「我的配色」三色，不碰主题与样式 | **0.31 MB** |
