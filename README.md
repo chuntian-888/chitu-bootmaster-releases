@@ -21,7 +21,7 @@
 <p>
   <a href="https://github.com/chuntian-888/chitu-bootmaster"><b>💻 源码仓库</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.156</b></a>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.157</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本</b></a>
 </p>
@@ -36,7 +36,8 @@
 
 | 版本 | 说明 | 大小 |
 | --- | --- | --- |
-| [**v1.9.156**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.156) | 当前版 · 波形带换成发光丝带线：一根横向三色渐变的细线 + 四层由宽到窄的辉光，线下压一层柔雾和细竖梳纹，外加两条错位的副线与浪尖光点；起伏放到容器 58%；不再是实心色块 | **0.32 MB** |
+| [**v1.9.157**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.157) | 当前版 · 波形带配色照旧跟专辑封面走，新增 glowUp 提亮：三色明度不低于 0.88、饱和不低于 0.62，深色/黑白封面下丝带也不会发闷成一条脏线 | **0.32 MB** |
+| [**v1.9.156**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.156) | 上一版 · 波形带换成发光丝带线：一根横向三色渐变的细线 + 四层由宽到窄的辉光，线下压一层柔雾和细竖梳纹，外加两条错位的副线与浪尖光点；起伏放到容器 58%；不再是实心色块 | **0.32 MB** |
 | [**v1.9.155**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.155) | 上一版 · 波形带重做：不再是整面实心白墙，改成贴底一条等厚丝带（带厚固定、起伏压到容器 45%），「高」档也只到屏幕下半截不盖图标；三段改成底灰蓝 44% / 中亮蓝 78% / 顶 20% 细白边，顶边多平滑一遍；修掉在设置页点外观时浮层重新压回界面的遮挡问题，「律动条」页里加了一块缩小预览 | **0.32 MB** |
 | [**v1.9.154**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.154) | 旧版 · 律动条从高级设置里拎出来，侧栏在「网络存储」下单独一项（频谱图标）：上面是「底部律动条」总开关，下面一页摆开贴哪边 / 长度 / 高度 / 密度 / 条宽 / 形态六组，点一下当场生效；高级设置里重复的两行已去掉 | **0.33 MB** |
 | [**v1.9.153**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.153) | 旧版 · 左侧栏重排：六个菜单项按剩余高度均分铺满（行高约 82），把原来压在菜单下的大空白变成行间距，盲点热区一起变大；底部身份卡加高贴底、底色提亮一档配细边框，标题放大到 28、中间一行大字「开机一把过」，版本与平台压成最底一行 13/12 号灰字、去掉紫色胶囊；左上品牌方块换成白色「赤」字 | **0.32 MB** |
