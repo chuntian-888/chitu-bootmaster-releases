@@ -1,1 +1,10 @@
-{"notes":"「检查更新」从高级设置页底拎出来，单独挂在侧栏「赤兔自启」身份卡下面：点一下直接开窗并立刻查，查到新版那颗按钮就地变「升级到 vX」并转暖橙；高级设置页底那行撤掉。","versionCode":176,"versionName":"1.9.165","md5":"DA3DCA5C37460C8447CACA4A73EA8C4E","publishedAt":"2026-12-03","lanzou":"https://wwavx.lanzouc.com/im03Z4ickdsb","apk":"https://github.com/chuntian-888/chitu-bootmaster-releases/releases/download/chitu-v1.9.165/chitu_v1.9.165.apk","size":350635}
+{
+  "notes": "「高级设置 → 开机附加动作」里那串四周氛围灯项整块搬到侧栏「律动条」页，紧跟在「底部律动条」下面（总开关/效果预览/风格/配色/颜色自定义专区/跟着当前歌曲换色/样式/方向与厚度/点亮预览/音乐律动/播放状态识别）；高级设置页原位只留一行灰字指路；逻辑没改，开机那一刻四边照旧亮、做完淡出。",
+  "versionCode": 177,
+  "versionName": "1.9.166",
+  "md5": "344C546650BE66CB7E2D5A0ECC610A21",
+  "publishedAt": "2026-12-04",
+  "lanzou": "https://wwavx.lanzouc.com/iSwWN4icplja",
+  "apk": "https://github.com/chuntian-888/chitu-bootmaster-releases/releases/download/chitu-v1.9.166/chitu_v1.9.166.apk",
+  "size": 351033
+}
