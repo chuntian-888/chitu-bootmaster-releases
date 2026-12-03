@@ -1,10 +1,10 @@
 {
-  "notes": "封面取色现在把「取不到」的原因说清楚：专区里多一行自查（通知使用权 / 在放的歌名 / 封面有没有）+「去开」直达设置；「跟着当前歌曲换色」打开时若配色还不是「我的配色」，自动按当前这首取色并切过去。",
-  "versionCode": 178,
-  "versionName": "1.9.167",
-  "md5": "A79BB6275FD9575C56ABAE0FF1294615",
+  "notes": "取色多一条兜底：通知监听缓存媒体通知里的大图，播放器会话不报封面时用它顶上（只认 5 分钟内的）；弹窗写明来源是「正在播放的封面」还是「播放器通知里的封面」。",
+  "versionCode": 179,
+  "versionName": "1.9.168",
+  "md5": "EB75D5F4D4D2150EB7119316D86B07A6",
   "publishedAt": "2026-12-04",
-  "lanzou": "https://wwavx.lanzouc.com/iYL8d4ictn5c",
-  "apk": "https://github.com/chuntian-888/chitu-bootmaster-releases/releases/download/chitu-v1.9.167/chitu_v1.9.167.apk",
-  "size": 352448
+  "lanzou": "https://wwavx.lanzouc.com/iC4wd4icx1od",
+  "apk": "https://github.com/chuntian-888/chitu-bootmaster-releases/releases/download/chitu-v1.9.168/chitu_v1.9.168.apk",
+  "size": 353948
 }
