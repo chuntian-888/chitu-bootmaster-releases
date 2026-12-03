@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/platform-Android%208.0%20x86-3DDC84?logo=android&logoColor=white">
   <img src="https://img.shields.io/badge/client-Haval%20Chitu%2012.3%22-7B61FF">
   <img src="https://img.shields.io/github/v/release/chuntian-888/chitu-bootmaster-releases?label=latest&color=2EA043">
-  <img src="https://img.shields.io/badge/size-0.32%20MB-2EA043">
+  <img src="https://img.shields.io/badge/size-0.33%20MB-2EA043">
   <img src="https://img.shields.io/badge/package-com.chitu.bootmaster-0A66C2">
   <img src="https://img.shields.io/badge/license-Personal%20Use-black">
 </p>
@@ -21,7 +21,7 @@
 <p>
   <a href="https://github.com/chuntian-888/chitu-bootmaster"><b>💻 源码仓库</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.162</b></a>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.163</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本</b></a>
 </p>
@@ -36,7 +36,8 @@
 
 | 版本 | 说明 | 大小 |
 | --- | --- | --- |
-| [**v1.9.162**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.162) | 当前版 · 侧栏身份卡删掉「开机一把过」收成窄条；「版本与更新」收成一行入口，点开是独立窗口，窗口内查更新、下载安装 | **0.33 MB** |
+| [**v1.9.163**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.163) | 当前版 · 检查更新的下载改在 APP 内就地进行：窗口里自绘进度条实时走百分比，下完就地「立即安装」，不再往通知栏扔；高级设置页底那句重复小字删掉 | **0.33 MB** |
+| [**v1.9.162**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.162) | 旧版 · 侧栏身份卡删掉「开机一把过」收成窄条；「版本与更新」收成一行入口，点开是独立窗口，窗口内查更新、下载安装 | **0.33 MB** |
 | [**v1.9.161**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.161) | 旧版 · 检查更新改为顺手自动查：进「高级设置」静默查一次（12 小时不重复），有新版会在「版本与更新」卡片上标出并给「升级到 vX」 | **0.33 MB** |
 | [**v1.9.160**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.160) | 旧版 · 新增「检查更新」：没有服务器，直接读 GitHub Releases（api.github.com），不通退回 jsDelivr 的 version.json；有新版可一键下载并安装，另有蓝奏备用 | **0.33 MB** |
 | [**v1.9.159**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.159) | 旧版 · 调试预览新增演示信号（16 段合成频谱 + 2.4 秒节拍包络），页内预览与放大窗没放歌也一直在动；桌面真律动条仍跟播放器走 | **0.33 MB** |
