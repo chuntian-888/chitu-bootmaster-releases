@@ -1,10 +1,10 @@
 {
-  "notes": "取色多一条兜底：通知监听缓存媒体通知里的大图，播放器会话不报封面时用它顶上（只认 5 分钟内的）；弹窗写明来源是「正在播放的封面」还是「播放器通知里的封面」。",
-  "versionCode": 179,
-  "versionName": "1.9.168",
-  "md5": "EB75D5F4D4D2150EB7119316D86B07A6",
+  "notes": "律动条现在真跟专辑封面换色：柱状整排按专辑三色从左到右插值，每根柱分底暗 / 本色 / 提亮三层，不再被灰蓝亮蓝冲淡成白条；开着「跟着当前歌曲换色」时不再要求配色停在「我的配色」；修掉内存里没有配色时跟歌轮询直接跳过、永远等不到第一次取色的问题。",
+  "versionCode": 180,
+  "versionName": "1.9.169",
+  "md5": "F6C9B65FF8FC36C58A0B91CFD6DEFA9F",
   "publishedAt": "2026-12-04",
-  "lanzou": "https://wwavx.lanzouc.com/iC4wd4icx1od",
-  "apk": "https://github.com/chuntian-888/chitu-bootmaster-releases/releases/download/chitu-v1.9.168/chitu_v1.9.168.apk",
-  "size": 353948
+  "lanzou": "https://wwavx.lanzouc.com/iWRTO4icxmaf",
+  "apk": "https://github.com/chuntian-888/chitu-bootmaster-releases/releases/download/chitu-v1.9.169/chitu_v1.9.169.apk",
+  "size": 354383
 }
