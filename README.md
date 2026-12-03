@@ -21,7 +21,7 @@
 <p>
   <a href="https://github.com/chuntian-888/chitu-bootmaster"><b>💻 源码仓库</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.168</b></a>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.169</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本</b></a>
 </p>
@@ -36,7 +36,8 @@
 
 | 版本 | 说明 | 大小 |
 | --- | --- | --- |
-| [**v1.9.168**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.168) | 当前版 · 播放器不报封面的车机也能取色了：通知监听缓存媒体通知里的大图兜底，弹窗写明来源是「正在播放的封面」还是「通知里的封面」 | **0.34 MB** |
+| [**v1.9.169**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.169) | 当前版 · 律动条真跟专辑封面换色：整排按三色插值、每根分底暗/本色/提亮，深色桌面上不再是一排白条；开着跟歌换色时不用再把配色停在「我的配色」 | **0.34 MB** |
+| [**v1.9.168**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.168) | 旧版 · 播放器不报封面时用通知大图兜底取色 | **0.34 MB** |
 | [**v1.9.167**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.167) | 旧版 · 封面取色多一行自查（通知使用权 / 在放歌名 / 封面有没有）+「去开」直达设置 | **0.34 MB** |
 | [**v1.9.166**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.166) | 旧版 · 四周氛围灯整块搬进「律动条」页，紧跟在「底部律动条」下面；高级设置页原位只留一行灰字指路 | **0.33 MB** |
 | [**v1.9.165**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.165) | 旧版 · 「检查更新」从高级设置页底拎出来，单独挂在侧栏「赤兔自启」身份卡下面，点一下就开窗并立刻查 | **0.33 MB** |
@@ -178,5 +179,6 @@ adb install -r -t chitu_v1.9.121_x86.apk
 「哈弗」「长城」等商标归其权利人所有，本项目与其无隶属关系。
 
 <div align="center"><sub>Made for my own Haval Chitu · 仅供自用调试</sub></div>
+
 
 
