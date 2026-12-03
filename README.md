@@ -21,7 +21,7 @@
 <p>
   <a href="https://github.com/chuntian-888/chitu-bootmaster"><b>💻 源码仓库</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.165</b></a>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.166</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本</b></a>
 </p>
@@ -36,7 +36,8 @@
 
 | 版本 | 说明 | 大小 |
 | --- | --- | --- |
-| [**v1.9.165**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.165) | 当前版 · 「检查更新」从高级设置页底拎出来，单独挂在侧栏「赤兔自启」身份卡下面：点一下直接开窗并立刻查，查到新版那颗按钮就地变「升级到 vX」并转暖橙 | **0.33 MB** |
+| [**v1.9.166**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.166) | 当前版 · 四周氛围灯整块搬进「律动条」页，紧跟在「底部律动条」下面；高级设置页原位只留一行灰字指路，逻辑没改，开机那一刻照旧亮 | **0.33 MB** |
+| [**v1.9.165**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.165) | 旧版 · 「检查更新」从高级设置页底拎出来，单独挂在侧栏「赤兔自启」身份卡下面，点一下就开窗并立刻查 | **0.33 MB** |
 | [**v1.9.164**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.164) | 旧版 · 入口行的「打开」改成「检查更新」，点一下就开窗并立刻查，查完入口行跟着变「升级到 vX」 | **0.33 MB** |
 | [**v1.9.163**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.163) | 旧版 · 检查更新的下载改在 APP 内就地进行：窗口里自绘进度条实时走百分比，下完就地「立即安装」，不再往通知栏扔；高级设置页底那句重复小字删掉 | **0.33 MB** |
 | [**v1.9.162**](https://github.com/chuntian-888/chitu-bootmaster-releases/releases/tag/chitu-v1.9.162) | 旧版 · 侧栏身份卡删掉「开机一把过」收成窄条；「版本与更新」收成一行入口，点开是独立窗口，窗口内查更新、下载安装 | **0.33 MB** |
