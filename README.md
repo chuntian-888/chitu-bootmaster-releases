@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/platform-Android%208.0%20x86-3DDC84?logo=android&logoColor=white">
   <img src="https://img.shields.io/badge/client-Haval%20Chitu%2012.3%22-7B61FF">
   <img src="https://img.shields.io/github/v/release/chuntian-888/chitu-bootmaster-releases?label=latest&color=2EA043">
-  <img src="https://img.shields.io/badge/size-0.33%20MB-2EA043">
+  <img src="https://img.shields.io/badge/size-0.39%20MB-2EA043">
   <img src="https://img.shields.io/badge/package-com.chitu.bootmaster-0A66C2">
   <img src="https://img.shields.io/badge/license-Personal%20Use-black">
 </p>
@@ -21,7 +21,7 @@
 <p>
   <a href="https://github.com/chuntian-888/chitu-bootmaster"><b>💻 源码仓库</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.170</b></a>
+  <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases/latest"><b>⬇ 下载最新版 v1.9.231</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/chuntian-888/chitu-bootmaster-releases/releases"><b>📦 全部版本</b></a>
 </p>
