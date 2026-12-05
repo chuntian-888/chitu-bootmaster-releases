@@ -1,10 +1,7 @@
 {
-  "versionCode": 253,
-  "publishedAt": "2026-12-05",
-  "size": 419169,
-  "lanzou": "https://wwavx.lanzouc.com/i3Lm44il3h2b",
-  "notes": "最底屏两列拉齐：白名单说明从 5 条压密改成「引言 + 4 条短步骤」，行距放开、不再贴卡底；删掉重复尾注，两列底边基本齐平；厂商入口三个长包名拆开单列，不再折碎。",
-  "apk": "https://github.com/chuntian-888/chitu-bootmaster-releases/releases/download/chitu-v1.9.242/chitu_v1.9.242.apk",
-  "md5": "24807C937BCA62D6C59ADF79B30ABE9C",
-  "versionName": "1.9.242"
+  "versionCode": 254,
+  "versionName": "1.9.243",
+  "url": "https://wwavx.lanzouc.com/iIX8W4il4v7g",
+  "md5": "EB692AF0EF44D13A1B2FCB8B67485877",
+  "note": "高级设置改成顶部选项卡，删掉三指调亮度与竖屏支持"
 }
