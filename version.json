@@ -1,10 +1,10 @@
 {
-  "versionCode": 250,
+  "versionCode": 251,
   "publishedAt": "2026-12-05",
-  "size": 421731,
-  "lanzou": "https://wwavx.lanzouc.com/iqSyc4ikylad",
-  "notes": "照抖音那条教程补齐：小白点（可拖浮窗＋五项快捷菜单）、三指上下滑调亮度（5%~100% 带浮条）；高级设置新增快捷手势卡和系统亮度授权。并入 232~238：内存页数字刷新修复、四球收敛三球、工具菜单去重、独占改说人话。",
-  "apk": "https://github.com/chuntian-888/chitu-bootmaster-releases/releases/download/chitu-v1.9.239/chitu_v1.9.239.apk",
-  "md5": "6A868094BCD3F1068BB8C859DD7C95B2",
-  "versionName": "1.9.239"
+  "size": 418187,
+  "lanzou": "",
+  "notes": "高级设置整页一分为二：左列手势/无障碍/皮肤/自检/厂商入口/白名单，右列自动执行/开机自启/设备备份。小白点整块删掉，不再挂球；三指调亮度保留在左列手势卡。",
+  "apk": "https://github.com/chuntian-888/chitu-bootmaster-releases/releases/download/chitu-v1.9.240/chitu_v1.9.240.apk",
+  "md5": "DC1C22BEF49A143DC37324657DE62BD4",
+  "versionName": "1.9.240"
 }
