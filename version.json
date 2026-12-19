@@ -1,11 +1,11 @@
 {
-  "versionCode": 286,
-  "versionName": "1.9.275",
-  "notes": "v1.9.275 清理一个无入口旧解锁页残留类；首页/设置/试跑浮窗/检查更新链路回归，任务配置保留",
-  "apk": "https://github.com/chuntian-888/chitu-bootmaster-releases/releases/download/chitu-v1.9.275/chitu_v1.9.275_x86.apk",
-  "size": 354813,
-  "lanzou": "https://wwavx.lanzouc.com/iuxso4jo6k8h",
-  "url": "https://wwavx.lanzouc.com/iuxso4jo6k8h",
-  "md5": "2CDAC24B803095996EDDB2470C2EC319",
-  "note": "清理残留旧代码"
+  "versionCode": 289,
+  "versionName": "1.9.278",
+  "notes": "v1.9.278 Java + Kotlin + C/C++ 三语言混编：设置页新增混合引擎自检；App 内不再联网（检查更新与下载链路已删）",
+  "apk": "https://github.com/chuntian-888/chitu-bootmaster-releases/releases/download/chitu-v1.9.278/chitu_v1.9.278.apk",
+  "size": 831270,
+  "lanzou": "",
+  "url": "",
+  "md5": "256EA36757EE3D80A03A46308242565C",
+  "note": "三语言混编版"
 }
